@@ -20,8 +20,9 @@ Vue 3 integration for [Laravel Localizer](https://github.com/devwizardhq/laravel
 
 ## Requirements
 
+- Node.js 20 or 22 and newer
 - Vue 3.0+
-- Inertia.js v1 or v2
+- Inertia.js v1, v2, or v3
 - Laravel Localizer backend package
 
 ## Installation
